@@ -1,0 +1,6 @@
+pandas
+numpy
+vaderSentiment
+streamlit
+matplotlib
+Pillow
